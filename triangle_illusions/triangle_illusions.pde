@@ -27,8 +27,7 @@ void draw() {
     pushMatrix();
     rotate(angle*change);
     triangle(0, 0, 420, 25, 420, -25);
-    angle = angle + 0.25;
+    angle = angle + 0.55;
     popMatrix();
   }
-  change += 0.001;
 }
